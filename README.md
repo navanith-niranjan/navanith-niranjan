@@ -3,7 +3,7 @@
   🙉
 </h1>
 
-<h4 align="center">Mechanical Engineering Graduate ⚙️ | Pursuing AI & Embedded Software Roles 🚀 | Based in Toronto 📍</h4>
+<h4 align="center">Mechanical Engineering Graduate ⚙️ | Pursuing Embedded Software Roles 🚀 | Based in Toronto 📍</h4>
 
 <div align="center">
 
